@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberwatch Labs</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #0b0f16;
+            color: #d8e1ff;
+        }
+
+        /* Header */
+        header {
+            background: #0f1624;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #1b2a41;
+        }
+
+        .logo {
+            white-space: pre;
+            font-family: "Courier New", monospace;
+            color: #4aa3ff;
+            font-size: 12px;
+        }
+
+        /* Nav */
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #132034;
+            padding: 12px 0;
+            border-bottom: 2px solid #1b2a41;
+        }
+
+        nav a {
+            color: #9bbcff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #4aa3ff;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #0f1624 0%, #0b0f16 100%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #4aa3ff;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 15%;
+        }
+
+        h2 {
+            color: #4aa3ff;
+            font-size: 32px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: #101722;
+            padding: 20px;
+            border: 1px solid #1b2a41;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #00000055;
+        }
+
+        .card h3 {
+            color: #70b3ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            background: #0f1624;
+            color: #8ca6d9;
+            border-top: 2px solid #1b2a41;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+<pre class="logo">
+   ____      _                __        __        _       _     
+  / ___|   __| |  _   _   ___  \ \      / /  __ _ | |_    | |__  
+  \___ \  / _` | | | | | / _ \  \ \ /\ / /  / _` || __|   | '_ \ 
+   ___) || (_| | | |_| ||  __/   \ V  V /  | (_| || |_    | | | |
+  |____/  \__,_|  \__, | \___|    \_/\_/    \__,_| \__|   |_| |_|
+                   |___/                              
+                      CYBERWATCH LABS
+</pre>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#areas">Áreas de Enfoque</a>
+    <a href="#articulos">Artículos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+    <h1>Cyberwatch Labs</h1>
+    <p>
+        Plataforma técnica especializada en defensa digital, análisis de amenazas
+        y seguridad ofensiva. Enfocada en proveer contenido riguroso, actualizado
+        y estructurado bajo estándares profesionales del sector.
+    </p>
+</section>
+
+<section id="areas">
+    <h2>Áreas de Enfoque</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Ciberdefensa y Hardening</h3>
+            <p>
+                Implementación de políticas de seguridad, CIS Benchmarks,
+                mitigación de vectores de ataque y estrategias de protección
+                basadas en principios Zero Trust.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Seguridad Ofensiva</h3>
+            <p>
+                Pentesting orientado a metodologías estándar, explotación de 
+                vulnerabilidades, análisis de superficies de ataque y 
+                procedimientos de post-explotación controlada.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Threat Intelligence</h3>
+            <p>
+                Identificación de IoCs, monitoreo de campañas activas, 
+                perfiles de amenaza, análisis de malware y clasificación 
+                basada en MITRE ATT&CK.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Ciberhigiene Avanzada</h3>
+            <p>
+                Seguridad de sistemas, autenticación avanzada, privacidad,
+                robustecimiento de redes domésticas y empresariales, y 
+                gestión de riesgos.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="articulos">
+    <h2>Últimos Artículos</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Análisis técnico de campañas modernas de phishing</h3>
+            <p>Desglose de vectores usados en ataques recientes, IoCs y patrones recurrentes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Endurecimiento de Windows 11 para entornos corporativos</h3>
+            <p>Guía de medidas prácticas basadas en CIS, NIST y controles defensivos actuales.</p>
+        </div>
+
+        <div class="card">
+            <h3>Introducción al análisis de malware</h3>
+            <p>Primeros pasos con análisis estático/dinámico, sandboxing y herramientas libres.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>
+        Para consultas, colaboraciones o propuestas técnicas:  
+        <br><br>
+        📧 <strong>tu-correo@ejemplo.com</strong>  
+        <br>
+        🔗 GitHub: <strong>tu-usuario</strong>  
+        <br>
+        🔗 LinkedIn: <strong>tu-perfil</strong>
+    </p>
+</section>
+
+<footer>
+    © 2025 Cyberwatch Labs — Investigación y Seguridad Digital.
+</footer>
+
+</body>
+</html>
